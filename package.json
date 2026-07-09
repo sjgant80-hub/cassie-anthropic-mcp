@@ -1,0 +1,28 @@
+{
+  "name": "@ai-native-solutions/cassie-anthropic-mcp",
+  "version": "1.0.0",
+  "description": "cassie-anthropic MCP server · stdio wrapper around @ai-native-solutions/cassie-anthropic-sdk",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "cassie-anthropic-mcp": "src/index.js"
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": ["cassie-anthropic", "mcp", "model-context-protocol", "ai-native-solutions"],
+  "author": "AI-Native Solutions",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/cassie-anthropic-mcp.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@ai-native-solutions/cassie-anthropic-sdk": "^1.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
